@@ -56,8 +56,8 @@ Create a daily note without any friction.
 
 Added the `Mon 3 Jan 2022`
 
-Last update on Tue Dec 01 2026
+Last update on Thu Dec 03 2026
 
-**30 day before 2027 ⏱** days before new years
+**29 day before 2027 ⏱** days before new years
 
-🤖 This README.md is updated with pleasure, by Gabot ❤️
+🤖 This README.md is updated with cruelty, by Gabot ❤️
